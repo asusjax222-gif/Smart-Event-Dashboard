@@ -33,4 +33,5 @@ A hands-on project for Web Dev II (Unit 1) demonstrating vanilla JavaScript DOM 
 - Course: Web Dev II
 
 ## Output ss
-[ss](<Screenshot 2026-02-10 231956.png>)
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/65a1d024-5f2f-45ec-85d7-b05fa2ed1f68" />
+
